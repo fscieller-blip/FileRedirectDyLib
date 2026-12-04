@@ -1,6 +1,7 @@
 name: Test Github Actions
 
-on: 
+on:
+  push:
   worflow_dispatch:
 
 jobs:

@@ -6,7 +6,7 @@ on:
 
 jobs:
   test:
-   runs-on: ubuntu-latest
-   steps:
+    runs-on: ubuntu-latest
+    steps:
       - name: Test
         run: echo "Github Actions fonctionne" 

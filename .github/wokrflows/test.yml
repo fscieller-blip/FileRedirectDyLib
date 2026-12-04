@@ -1,0 +1,11 @@
+name: Test Github Actions
+
+on: 
+  worflow_dispatch:
+
+jobs:
+  test:
+    run-on: ubuntu-latest
+    steps:
+      - name: Test
+        run: echo "Github Actions fonctionne" 
